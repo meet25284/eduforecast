@@ -63,3 +63,4 @@ EduForecast/
 
 3. The app will open in your browser. Use the sidebar to move between pages:
    Home, Dataset Overview, Data Visualization, Prediction, Model Performance.
+# eduforecast
